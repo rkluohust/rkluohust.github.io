@@ -24,12 +24,12 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 # News
 - <font color="red">[NEW!]</font> [26-02-18] One paper have been accepted by IEEE TMC! Congrats to Peng!
 - <font color="red">[NEW!]</font> [26-01-26] Two papers have been accepted by ICLR'2026! Congrats to Changwei and Jiarui!
-- <font color="red">[NEW!]</font> [26-01-14] Three papers have been accepted by WWW'2026! Congrats to Jiadong, Peize, Zixiao and collaborators!
+- <font color="red">[NEW!]</font> [26-01-14] Three papers have been accepted by WWW'2026! Congrats to Jiadong, Peize, Zixiao, and collaborators!
 - <font color="red">[NEW!]</font> [26-01-04] One paper has been accepted by IEEE TMC! Congrats to Peize!
-- <font color="red">[NEW!]</font> [25-11-15] One paper has been accepted by IEEE TPDS! Congrats to Wang!
-- <font color="red">[NEW!]</font> [25-09-27] One paper has been accepted by IEEE TPDS! Congrats to Jiadong!
-- <font color="red">[NEW!]</font> [25-09-25] One paper has been accepted by IEEE TSC! Congrats to Zhongkai and Anqi!
-- <font color="red">[NEW!]</font> [25-09-19] One paper has been accepted by NeurIPS'2025! Congrats to Changwei!
+-  [25-11-15] One paper has been accepted by IEEE TPDS! Congrats to Wang!
+-  [25-09-27] One paper has been accepted by IEEE TPDS! Congrats to Jiadong!
+-  [25-09-25] One paper has been accepted by IEEE TSC! Congrats to Zhongkai and Anqi!
+-  [25-09-19] One paper has been accepted by NeurIPS'2025! Congrats to Changwei!
 -  [25-01-20] One paper has been accepted by WWW'2025! Congrats to Jing!
 -  [25-01-14] One paper has been accepted by IEEE TMC! Congrats to Zujia!
 -  [24-11-11] Mengxi has received the highest undergraduate award—the National Scholarship! Congrats to Mengxi!
@@ -52,7 +52,7 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 ## 2026
 
 - **Ruikun Luo**, Peng Jin, Yipeng Liu, Qiang He, Feifei Chen, Song Wu, Hai Jin, Jing Yang, Yuan Gao, Iqbal Gondal, and Xiaoyu Xia, _Disguiser: A Privacy-Preserving Scheme for Efficient Edge User Allocation_, IEEE
-Transactions on Mobile Computing. (TMC, CCF A).
+Transactions on Mobile Computing. (**TMC**, CCF A).
 
 - **Ruikun Luo**, Changwei Gu, Jing Yang, Yuan Gao, Jieming Yang, Song Wu, Hai Jin, Xiaoyu Xia, _APT: Towards Universal Scene Graph Generation via Plug-in Adaptive Prompt Tuning_, International Conference on
 Learning Representations. (**ICLR**)
