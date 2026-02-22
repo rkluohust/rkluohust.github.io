@@ -22,6 +22,7 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 <font color="red">(I am looking for highly motivated undergraduate students with a strong passion for working with me. If interested, please drop me a message by email.)</font>
   
 # News
+- <font color="red">[NEW!]</font> [26-02-18] One paper have been accepted by IEEE TMC! Congrats to Peng!
 - <font color="red">[NEW!]</font> [26-01-26] Two papers have been accepted by ICLR'2026! Congrats to Changwei and Jiarui!
 - <font color="red">[NEW!]</font> [26-01-14] Three papers have been accepted by WWW'2026! Congrats to Jiadong, Peize, Zixiao and collaborators!
 - <font color="red">[NEW!]</font> [26-01-04] One paper has been accepted by IEEE TMC! Congrats to Peize!
@@ -50,6 +51,9 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 
 ## 2026
 
+- **Ruikun Luo**, Peng Jin, Yipeng Liu, Qiang He, Feifei Chen, Song Wu, Hai Jin, Jing Yang, Yuan Gao, Iqbal Gondal, and Xiaoyu Xia, _Disguiser: A Privacy-Preserving Scheme for Efficient Edge User Allocation_, IEEE
+Transactions on Mobile Computing. (TMC, CCF A).
+
 - **Ruikun Luo**, Changwei Gu, Jing Yang, Yuan Gao, Jieming Yang, Song Wu, Hai Jin, Xiaoyu Xia, _APT: Towards Universal Scene Graph Generation via Plug-in Adaptive Prompt Tuning_, International Conference on
 Learning Representations. (**ICLR**)
 
@@ -73,7 +77,7 @@ Conference on Learning Representations. (**ICLR**)
 
 - **Ruikun Luo**, Changwei Gu, Qiang He, Feifei Chen, Song Wu, Hai Jin, Yun Yang, _Sim-LLM: Optimizing LLM Inference at the Edge through Inter-Task KV Reuse_, The Annual Conference on Neural Information Processing Systems (**NeurIPS**, CCF A).
 
-- ShunDong Yang, Jing Yang, XiaowenJiang, Yuan Gao, Laurence Tianruo Yang, **Ruikun Luo**, Jieming Yang, _Towards Multimodal Inductive Learning: Adaptively Embedding MMKG via Prototypes_, ACM The Web Conference (**WWW**, CCF A).
+- ShunDong Yang, Jing Yang, Xiaowen Jiang, Yuan Gao, Laurence Tianruo Yang, **Ruikun Luo**, Jieming Yang, _Towards Multimodal Inductive Learning: Adaptively Embedding MMKG via Prototypes_, ACM The Web Conference (**WWW**, CCF A).
   
 - **Ruikun Luo**, Zujia Zhang, Qiang He, Mengxi Xu, Feifei Chen, Xiaohai Dai, Song Wu, and Hai Jin, _Cost-Effective Edge Data Caching with Failure Tolerance and Popularity Awareness_, IEEE Transactions on Mobile Computing (**TMC**, CCF A).
   
