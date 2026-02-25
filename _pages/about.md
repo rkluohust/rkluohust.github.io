@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a postdoc at the College of Computer Science and Technology at Huazhong University of Science and Technology (HUST), Wuhan, China. Before that, I got my BS. degree from Dalian Maritime University in Jun. 2018. I got my Ph.D degree from HUST in Jun. 2023, under the supervision of Prof. Hai Jin. My research interests mainly focus on edge storage and optimization algorithms. Nowadays, I work towards the synergy between artificial intelligence and edge computing, especially large language models.
+I am a postdoc at the College of Computer Science and Technology at Huazhong University of Science and Technology (HUST), Wuhan, China. Before that, I got my BS. degree from Dalian Maritime University in Jun. 2018. I got my Ph.D. degree from HUST in Jun. 2023, under the supervision of Prof. Hai Jin. My research interests mainly focus on edge storage and optimization algorithms. Nowadays, I work towards the synergy between artificial intelligence and edge computing, especially large language models.
 
 <font color="red">(I am looking for highly motivated undergraduate students with a strong passion for working with me. If interested, please drop me a message by email.)</font>
   
@@ -38,7 +38,7 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 <span class='anchor' id='-xl'></span>
 
 # 🎓 Education
-- *2026.02 - Now*, <a href="https://www.um.edu.mo/"><img class="svg" src="/images/UM_logo.svg" width="20pt"></a> University of Macau, Computer Architecture,  Postdoc
+- *2026.02 - Now*, <a href="https://www.um.edu.mo/"><img class="svg" src="/images/UM_logo.svg" width="20pt"></a> University of Macau, State Key Laboratory of Internet of Things for Smart City,  Postdoc
 - *2023.09 - 2026.02*, <a href="https://www.hust.edu.cn/"><img class="svg" src="/images/HUST_logo.svg" width="20pt"></a> Huazhong University of Science and Technology, Computer Architecture,  Postdoc
 - *2025.06 - 2025.07*, <a href="https://www.swinburne.edu.au//"><img class="svg" src="/images/Swin_logo.svg" width="20pt"></a> Swinburne University of Technology, Computer Science,  Visiting Scholar
 - *2018.09 - 2023.06*, <a href="https://www.hust.edu.cn/"><img class="svg" src="/images/HUST_logo.svg" width="23pt"></a> Huazhong University of Science and Technology, Computer Architecture,  Ph. D. without entrance examination 
@@ -51,14 +51,11 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 
 ## 2026
 
-- **Ruikun Luo**, Peng Jin, Yipeng Liu, Qiang He, Feifei Chen, Song Wu, Hai Jin, Jing Yang, Yuan Gao, Iqbal Gondal, and Xiaoyu Xia, _Disguiser: A Privacy-Preserving Scheme for Efficient Edge User Allocation_, IEEE
-Transactions on Mobile Computing. (**TMC**, CCF A).
+- **Ruikun Luo**, Peng Jin, Yipeng Liu, Qiang He, Feifei Chen, Song Wu, Hai Jin, Jing Yang, Yuan Gao, Iqbal Gondal, and Xiaoyu Xia, _Disguiser: A Privacy-Preserving Scheme for Efficient Edge User Allocation_, IEEE Transactions on Mobile Computing. (**TMC**, CCF A).
 
-- **Ruikun Luo**, Changwei Gu, Jing Yang, Yuan Gao, Jieming Yang, Song Wu, Hai Jin, Xiaoyu Xia, _APT: Towards Universal Scene Graph Generation via Plug-in Adaptive Prompt Tuning_, International Conference on
-Learning Representations. (**ICLR**)
+- **Ruikun Luo**, Changwei Gu, Jing Yang, Yuan Gao, Jieming Yang, Song Wu, Hai Jin, Xiaoyu Xia, _APT: Towards Universal Scene Graph Generation via Plug-in Adaptive Prompt Tuning_, International Conference on Learning Representations. (**ICLR**)
 
-- **Ruikun Luo**, Jiarui Wang, Yuan Gao, Jing Yang, Jieming Yang, Song Wu, Hai Jin, Xiaoyu Xia, _RLAP-CLIP: Continual Multimodal Learning with Prototype Adaptation and Difficulty-Aware Routing_, International
-Conference on Learning Representations. (**ICLR**)
+- **Ruikun Luo**, Jiarui Wang, Yuan Gao, Jing Yang, Jieming Yang, Song Wu, Hai Jin, Xiaoyu Xia, _RLAP-CLIP: Continual Multimodal Learning with Prototype Adaptation and Difficulty-Aware Routing_, International Conference on Learning Representations. (**ICLR**)
 
 - **Ruikun Luo**, Zixiao Feng, Lin Gu and Xiaoyu Xia, _IRAG: Robust Multimodal Retrieval-Augmented Generation via Hazard Separation_, ACM The Web Conference (**WWW**, CCF A).
 
@@ -69,6 +66,7 @@ Conference on Learning Representations. (**ICLR**)
 - **Ruikun Luo**, Peize Su, Jining Chen, Ningjiang Chen, Qiang He, Feifei Chen, Xia Xie, Yun Yang, _Edge DDoS Attack Mitigation under Uncertainty: A Deep Reinforcement Learning Approach_, IEEE Transactions on Mobile Computing (**TMC**, CCF A).
 
 ## 2025
+
 - **Ruikun Luo**, Wang Yang, Qiang He, Feifei Chen, Song Wu, Hai Jin, and Yun Yang, _EdgeDup: Popularity-aware Communication-efficient Decentralized Edge Data Deduplication_, IEEE Transactions on Parallel and Distributed Systems (**TPDS**, CCF A).
 
 - **Ruikun Luo**, Jiadong Zhao, Qiang He, Feifei Chen, Song Wu, Hai Jin, and Yun Yang, _Popularity-aware Data Placement in Erasure Coding-based Edge Storage Systems_, IEEE Transactions on Parallel and Distributed Systems (**TPDS**, CCF A).
