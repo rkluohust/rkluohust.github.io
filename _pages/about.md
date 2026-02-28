@@ -39,8 +39,8 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 
 # 🎓 Education
 - *2026.02 - Now*, <a href="https://www.um.edu.mo/"><img class="svg" src="/images/UM_logo.svg" width="20pt"></a> University of Macau, State Key Laboratory of Internet of Things for Smart City,  Postdoc
-- *2023.09 - 2026.02*, <a href="https://www.hust.edu.cn/"><img class="svg" src="/images/HUST_logo.svg" width="20pt"></a> Huazhong University of Science and Technology, Computer Architecture,  Postdoc
-- *2025.06 - 2025.07*, <a href="https://www.swinburne.edu.au//"><img class="svg" src="/images/Swin_logo.svg" width="20pt"></a> Swinburne University of Technology, Computer Science,  Visiting Scholar
+<!-- - *2025.06 - 2025.07*, <a href="https://www.swinburne.edu.au//"><img class="svg" src="/images/Swin_logo.svg" width="20pt"></a> Swinburne University of Technology, Computer Science,  Visiting Scholar -->
+- *2023.07 - 2026.01*, <a href="https://www.hust.edu.cn/"><img class="svg" src="/images/HUST_logo.svg" width="20pt"></a> Huazhong University of Science and Technology, Computer Architecture,  Postdoc
 - *2018.09 - 2023.06*, <a href="https://www.hust.edu.cn/"><img class="svg" src="/images/HUST_logo.svg" width="23pt"></a> Huazhong University of Science and Technology, Computer Architecture,  Ph. D. without entrance examination 
 - *2014.09 - 2018.06*, <a href="https://www.dlmu.edu.cn/"><img class="svg" src="/images/DMU_logo.svg" width="20pt"></a> Dalian Maritime University, Computer Scicence and Technology, Bachelor
  
