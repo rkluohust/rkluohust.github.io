@@ -53,9 +53,9 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 
 - **Ruikun Luo**, Peng Jin, Yipeng Liu, Qiang He, Feifei Chen, Song Wu, Hai Jin, Jing Yang, Yuan Gao, Iqbal Gondal, and Xiaoyu Xia, _Disguiser: A Privacy-Preserving Scheme for Efficient Edge User Allocation_, IEEE Transactions on Mobile Computing. (**TMC**, CCF A).
 
-- **Ruikun Luo**, Changwei Gu, Jing Yang, Yuan Gao, Jieming Yang, Song Wu, Hai Jin, Xiaoyu Xia, _APT: Towards Universal Scene Graph Generation via Plug-in Adaptive Prompt Tuning_, International Conference on Learning Representations. (**ICLR**)
+- **Ruikun Luo**, Changwei Gu, Jing Yang, Yuan Gao, Jieming Yang, Song Wu, Hai Jin, Xiaoyu Xia, _APT: Towards Universal Scene Graph Generation via Plug-in Adaptive Prompt Tuning_, International Conference on Learning Representations. (**ICLR**, CCF A)
 
-- **Ruikun Luo**, Jiarui Wang, Yuan Gao, Jing Yang, Jieming Yang, Song Wu, Hai Jin, Xiaoyu Xia, _RLAP-CLIP: Continual Multimodal Learning with Prototype Adaptation and Difficulty-Aware Routing_, International Conference on Learning Representations. (**ICLR**)
+- **Ruikun Luo**, Jiarui Wang, Yuan Gao, Jing Yang, Jieming Yang, Song Wu, Hai Jin, Xiaoyu Xia, _RLAP-CLIP: Continual Multimodal Learning with Prototype Adaptation and Difficulty-Aware Routing_, International Conference on Learning Representations. (**ICLR**, CCF A)
 
 - **Ruikun Luo**, Zixiao Feng, Lin Gu and Xiaoyu Xia, _IRAG: Robust Multimodal Retrieval-Augmented Generation via Hazard Separation_, ACM The Web Conference (**WWW**, CCF A).
 
