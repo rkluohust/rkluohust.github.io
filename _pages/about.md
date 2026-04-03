@@ -22,6 +22,7 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 <font color="red">(I am looking for highly motivated undergraduate students with a strong passion for working with me. If interested, please drop me a message by email.)</font>
   
 # News
+- <font color="red">[NEW!]</font> [26-04-03] One paper have been accepted by SIGIR! Congrats to Zihan!
 - <font color="red">[NEW!]</font> [26-03-24] One paper have been accepted by IEEE TPDS! Congrats to Zixiao!
 - <font color="red">[NEW!]</font> [26-03-08] One paper have been accepted by IEEE TSC! Congrats to Peng!
 - <font color="red">[NEW!]</font> [26-02-18] One paper have been accepted by IEEE TMC! Congrats to Peng!
@@ -53,7 +54,9 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 
 ## 2026
 
-- **Ruikun Luo**, Zixiao Feng, Qiang He, Feifei Chen, Song Wu, Hai Jin, and Xiaoyu Xia, _Popularity Uncertainty-aware Online Edge Data Migration_, IEEE Transactions on Parallel and Distributed Systems. (**TPDS**,CCF A ).
+- **Ruikun Luo**, Zihan Xing, Lin Gu, Song Wu, Hai Jin, and Xiaoyu Xia, _SRAG: A Lightweight and Specialized Retrieval-augmented Generation System at the Edge_, The ACM SIGIR Conference on Research and Development in Information Retrieval. (**SIGIR**, CCF A).
+
+- **Ruikun Luo**, Zixiao Feng, Qiang He, Feifei Chen, Song Wu, Hai Jin, and Xiaoyu Xia, _Popularity Uncertainty-aware Online Edge Data Migration_, IEEE Transactions on Parallel and Distributed Systems. (**TPDS**, CCF A ).
 
 - **Ruikun Luo**, Peng Jin, Qiang He, Feifei Chen, Song Wu, Hai Jin, and Yun Yang, _Latency Uncertainty-aware User Allocation in Mobile Edge Computing_, IEEE Transactions on Services Computing. (**TSC**, CCF A).
 
