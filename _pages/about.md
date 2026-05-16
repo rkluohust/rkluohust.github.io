@@ -22,7 +22,8 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 <font color="red">(I am looking for highly motivated undergraduate students with a strong passion for working with me. If interested, please drop me a message by email.)</font>
   
 # News
-- <font color="red">[NEW!]</font> [26-04-03] One paper have been accepted by SIGIR! Congrats to Zihan!
+- <font color="red">[NEW!]</font> [26-05-16] One paper have been accepted by KDD'2026! Congrats to Changwei!
+- <font color="red">[NEW!]</font> [26-04-03] One paper have been accepted by SIGIR'2026! Congrats to Zihan!
 - <font color="red">[NEW!]</font> [26-03-24] One paper have been accepted by IEEE TPDS! Congrats to Zixiao!
 - <font color="red">[NEW!]</font> [26-03-08] One paper have been accepted by IEEE TSC! Congrats to Peng!
 - <font color="red">[NEW!]</font> [26-02-18] One paper have been accepted by IEEE TMC! Congrats to Peng!
@@ -53,6 +54,7 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 (Corresponding authors=*)
 
 ## 2026
+- **Ruikun Luo**, Changwei Gu, Jing Yang, Hongming Liang, Yuan Gao, Xiaofen Wang, Qiang He, Song Wu, Laurence Tianruo Yang, and Hai Jin, _Structure Is All You Need to Reuse: Accelerating GraphRAG via Meta-Structure-Aware KV Caching_, ACM SIGKDD Conference on Knowledge Discovery and Data Mining. (**SIGKDD**, CCF A)
 
 - **Ruikun Luo**, Zihan Xing, Lin Gu, Song Wu, Hai Jin, and Xiaoyu Xia, _SRAG: A Lightweight and Specialized Retrieval-augmented Generation System at the Edge_, The ACM SIGIR Conference on Research and Development in Information Retrieval. (**SIGIR**, CCF A).
 
