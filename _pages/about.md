@@ -34,7 +34,7 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 -  [25-09-27] One paper has been accepted by IEEE TPDS! Congrats to Jiadong!
 -  [25-09-25] One paper has been accepted by IEEE TSC! Congrats to Zhongkai and Anqi!
 -  [25-09-19] One paper has been accepted by NeurIPS'2025! Congrats to Changwei!
--  [25-01-20] One paper has been accepted by WWW'2025! Congrats to Jing!
+[//]:#  [25-01-20] One paper has been accepted by WWW'2025! Congrats to Jing!
 -  [25-01-14] One paper has been accepted by IEEE TMC! Congrats to Zujia!
 -  [24-11-11] Mengxi has received the highest undergraduate award—the National Scholarship! Congrats to Mengxi!
 -  [24-10-30] Two papers have been accepted by IEEE TPDS! Congrats to Mengxi!
