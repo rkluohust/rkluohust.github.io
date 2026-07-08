@@ -42,7 +42,7 @@ I am currently a Postdoctoral Research Fellow at National Key Laboratory of IoTS
 
 <span class='anchor' id='-xl'></span>
 
-# 🎓 Education
+# 🎓 Education/Work
 - *2026.02 - Now*, <a href="https://www.um.edu.mo/"><img class="svg" src="/images/UM_logo.svg" width="20pt"></a> University of Macau, State Key Laboratory of Internet of Things for Smart City,  Postdoc
 <!-- - *2025.06 - 2025.07*, <a href="https://www.swinburne.edu.au//"><img class="svg" src="/images/Swin_logo.svg" width="20pt"></a> Swinburne University of Technology, Computer Science,  Visiting Scholar -->
 - *2023.07 - 2026.01*, <a href="https://www.hust.edu.cn/"><img class="svg" src="/images/HUST_logo.svg" width="20pt"></a> Huazhong University of Science and Technology, Computer Architecture,  Postdoc
