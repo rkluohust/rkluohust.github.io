@@ -28,7 +28,7 @@ I am a postdoc at the College of Computer Science and Technology at Huazhong Uni
 - <font color="red">[NEW!]</font> [26-03-08] One paper have been accepted by IEEE TSC! Congrats to Peng!
 - <font color="red">[NEW!]</font> [26-02-18] One paper have been accepted by IEEE TMC! Congrats to Peng!
 - <font color="red">[NEW!]</font> [26-01-26] Two papers have been accepted by ICLR'2026! Congrats to Changwei and Jiarui!
-- <font color="red">[NEW!]</font> [26-01-14] Three papers have been accepted by WWW'2026! Congrats to Jiadong, Peize, Zixiao, and collaborators!
+- <font color="red">[NEW!]</font> [26-01-14] Two papers have been accepted by WWW'2026! Congrats to Jiadong, and Zixiao!
 - <font color="red">[NEW!]</font> [26-01-04] One paper has been accepted by IEEE TMC! Congrats to Peize!
 -  [25-11-15] One paper has been accepted by IEEE TPDS! Congrats to Wang!
 -  [25-09-27] One paper has been accepted by IEEE TPDS! Congrats to Jiadong!
