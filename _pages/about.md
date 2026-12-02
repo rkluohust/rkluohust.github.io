@@ -23,14 +23,16 @@ I am currently a Postdoctoral Research Fellow at National Key Laboratory of IoTS
 <font color="red">(I am looking for highly motivated undergraduate students with a strong passion for working with me. If interested, please drop me a message by email.)</font>
   
 # News
+- <font color="red">[NEW!]</font> [26-11-09] One paper have been accepted by IEEE TPDS! Congrats to Xiaohai!
+- <font color="red">[NEW!]</font> [26-10-24] One paper have been accepted by IEEE TMC! Congrats to Xinyuan!
 - <font color="red">[NEW!]</font> [26-05-16] One paper have been accepted by KDD'2026! Congrats to Changwei!
 - <font color="red">[NEW!]</font> [26-04-03] One paper have been accepted by SIGIR'2026! Congrats to Zihan!
-- <font color="red">[NEW!]</font> [26-03-24] One paper have been accepted by IEEE TPDS! Congrats to Zixiao!
-- <font color="red">[NEW!]</font> [26-03-08] One paper have been accepted by IEEE TSC! Congrats to Peng!
-- <font color="red">[NEW!]</font> [26-02-18] One paper have been accepted by IEEE TMC! Congrats to Peng!
-- <font color="red">[NEW!]</font> [26-01-26] Two papers have been accepted by ICLR'2026! Congrats to Changwei and Jiarui!
-- <font color="red">[NEW!]</font> [26-01-14] Two papers have been accepted by WWW'2026! Congrats to Jiadong, and Zixiao!
-- <font color="red">[NEW!]</font> [26-01-04] One paper has been accepted by IEEE TMC! Congrats to Peize!
+-  [26-03-24] One paper have been accepted by IEEE TPDS! Congrats to Zixiao!
+-  [26-03-08] One paper have been accepted by IEEE TSC! Congrats to Peng!
+-  [26-02-18] One paper have been accepted by IEEE TMC! Congrats to Peng!
+-  [26-01-26] Two papers have been accepted by ICLR'2026! Congrats to Changwei and Jiarui!
+-  [26-01-14] Two papers have been accepted by WWW'2026! Congrats to Jiadong, and Zixiao!
+-  [26-01-04] One paper has been accepted by IEEE TMC! Congrats to Peize!
 -  [25-11-15] One paper has been accepted by IEEE TPDS! Congrats to Wang!
 -  [25-09-27] One paper has been accepted by IEEE TPDS! Congrats to Jiadong!
 -  [25-09-25] One paper has been accepted by IEEE TSC! Congrats to Zhongkai and Anqi!
@@ -55,6 +57,11 @@ I am currently a Postdoctoral Research Fellow at National Key Laboratory of IoTS
 (Corresponding authors=*)
 
 ## 2026
+
+- Xiaohai Dai, Yingbin Wang, Shaorui Xie, **Ruikun Luo#**, Rui Hao, Longlong Lin, Bin Xiao, Junhong Liu, _Nimbus: Adapting Asynchronous BFT Consensus for Real-World Deployments_, IEEE Transactions on Parallel and Distributed Systems. (**TPDS**, CCF A ).
+
+- **Ruikun Luo**, Xinyuan Cai, Qiang He, Feifei Chen, Hai Jin, Yun Yang, Yuan Wu, _Quantization-Aware Online Scheduling for Edge-Cloud Inference Serving_, IEEE Transactions on Mobile Computing. (**TMC**, CCF A).
+  
 - **Ruikun Luo**, Changwei Gu, Jing Yang, Hongming Liang, Yuan Gao, Xiaofen Wang, Qiang He, Song Wu, Laurence Tianruo Yang, and Hai Jin, _Structure Is All You Need to Reuse: Accelerating GraphRAG via Meta-Structure-Aware KV Caching_, ACM SIGKDD Conference on Knowledge Discovery and Data Mining. (**SIGKDD**, CCF A)
 
 - **Ruikun Luo**, Zihan Xing, Lin Gu, Song Wu, Hai Jin, and Xiaoyu Xia, _SRAG: A Lightweight and Specialized Retrieval-augmented Generation System at the Edge_, The ACM SIGIR Conference on Research and Development in Information Retrieval. (**SIGIR**, CCF A).
